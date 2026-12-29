@@ -3,3 +3,6 @@ database.real.php
 .env
 error_log
 *.log
+
+# Config local con credenciales reales (generada desde database.example.php)
+database.php

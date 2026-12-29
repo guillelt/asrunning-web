@@ -32,14 +32,14 @@ Rediseño completo del sitio con nueva identidad visual y funcionalidades amplia
 - `index.html` / `index.php` — landing page del sitio
 - `login.php` — acceso para atletas
 - `dashboard.php` — panel personalizado post-login
-- `database.php` — configuración de conexión a base de datos (ver nota)
+- `database.example.php` — plantilla de configuración de conexión (copiar como `database.php`, ignorado por git)
 - `logout.php` — cierre de sesión
 
 ## Configuración
 
 Para correr el proyecto localmente:
 
-1. Copiar `v2/database.php` y completar con las credenciales reales:
+1. Copiar `v2/database.example.php` como `v2/database.php` y completar con las credenciales reales (`database.php` está en `.gitignore`, no se sube):
 
 ```php
 $server   = 'localhost';
